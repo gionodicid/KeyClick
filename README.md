@@ -1,6 +1,6 @@
 # KeyClick
 
-A menu bar app that plays a mechanical-keyboard sound while you type anywhere on the Mac.
+A menu bar app that plays a mechanical-keyboard sound while you type anywhere on the Mac. A Windows port lives in [`windows/`](windows/README.md).
 
 - **Menu bar**: keyboard icon (filled = sounds on, outline = off, `!` = needs keyboard access)
 - **Key sounds** toggle (⌘K in the menu), five synthesized sounds (⌘1–⌘5): Clicky, Thock, Typewriter, Soft, Bubble
